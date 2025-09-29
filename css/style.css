@@ -1,0 +1,78 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f5f7;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-top: 50px;
+
+}
+
+.tickmark-logo {
+    position: absolute;
+    top: 50px;
+
+}
+
+.form-container {
+    background-color: #ffff;
+    width: 400px;
+    height: 350px;
+    margin: auto;
+    border-radius: 40px;
+    padding: 60px 40px;
+
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+}
+
+.form-group label {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #080808;
+}
+
+.form-group input {
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    font-size: 16px;
+
+}
+
+.form-group input:focus {
+    outline: none;
+    border: 2px solid blue;
+}
+
+.submit-button {
+    height: 40px;
+    width: 100%;
+    border-radius: 10px;
+    margin: 0, 20px;
+    cursor: pointer;
+    border: none;
+    background-color: #0874f2;
+    color: white;
+    font-size: 18px;
+}
+
+.submit-button:hover {
+    background-color: #005bb5;
+}
